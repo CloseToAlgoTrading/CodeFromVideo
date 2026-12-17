@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "authors": "Malik Magdon-Ismail, Amir F. Atiya, Amrit Pratap and Yaser S. Abu-Mostafa",
+      "id": "method-source",
+      "location": "Journal of Applied Probability 41 (2004), p. 147, section 1, maximum drawdown definition",
+      "rights": "Mathematical context paraphrased with attribution. Copyright Applied Probability Trust, 2004. No source text, figures, tables or data reused.",
+      "support": "The paper defines absolute drawdown as the largest decline from a prior high in a continuous process. Here the high and trough are observed on a discrete grid of log equity and the drop is converted to a percentage loss. The paper supplies context only. CTA calculated all results.",
+      "title": "On the Maximum Drawdown of a Brownian Motion",
+      "url": "https://home.work.caltech.edu/pub/Magdon-Ismail2004drawdown.pdf"
+    },
+    {
+      "authors": "European Central Bank",
+      "id": "ecb-eurusd",
+      "location": "Opening publication and use paragraphs, euro base-currency heading, USD row and Downloads → Time series → CSV (.zip). Live ECB Data Portal series EXR.D.USD.EUR.SP00.A at https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A and the Daily USD/EUR entry at https://data.ecb.europa.eu/data/concepts/united-states-dollar. Frozen study input from https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip retrieved December 14, 2026, eurofxref-hist.csv, Date and USD, January 4, 1999 through December 31, 2025. Archived ZIP SHA-256 088d71d10bcc39214ff4639021061e378b80c562e96a27af96fcf076e67791a1. Derived index SHA-256 ff5562b086406f71be9d0b48e0db9412ed10f8a424083c84b603a2f1bee387a2.",
+      "rights": "© European Central Bank, Frankfurt am Main, Germany. Original data available free from the ECB. Reuse with accurate attribution and explicit notice of modifications. For paid documents disclose free availability before payment and at each access. https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
+      "support": "The ECB identifies the daily US dollar quote per euro, working-day publication with TARGET closing-day exceptions, informational purpose and historical download. The live series provides the locator. CTA used the archived observations, normalized them to 100 at the first fixing, rounded to eight decimal places and calculated drawdowns. The supplied ecb_history.py and worker index_checks document and verify those transformations.",
+      "title": "Euro foreign exchange reference rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ]
+}
